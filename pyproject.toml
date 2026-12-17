@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-content-repurposer"
+version = "1.0.0"
+description = "Turn a long video into vertical shorts with Arabic captions burned in."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammed Wassim" }]
+dependencies = []
+keywords = ["arabic", "video", "shorts", "captions", "ffmpeg", "automation"]
+
+[project.scripts]
+repurpose = "repurposer.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

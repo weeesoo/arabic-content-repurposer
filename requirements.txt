@@ -1,0 +1,2 @@
+# No runtime dependencies: the pipeline uses the Python standard library and
+# ffmpeg only. Install ffmpeg and you are done.

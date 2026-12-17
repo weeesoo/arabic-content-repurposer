@@ -1,0 +1,22 @@
+# virtualenvs
+.venv/
+venv/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# secrets and local settings
+.env
+
+# generated output
+out/
+*.log
+
+# os noise
+.DS_Store
+Thumbs.db
